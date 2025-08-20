@@ -66,7 +66,7 @@ const FeaturesSection = () => {
           
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
             Access all the tools you need for decentralized finance in one secure, 
-            user-friendly platform built specifically for the Kaia ecosystem.
+            user-friendly platform powered by Shinrai Protocol on Kaia blockchain.
           </p>
         </div>
 
@@ -113,6 +113,7 @@ const FeaturesSection = () => {
                   <Button 
                     variant="outline" 
                     className="w-full group-hover:bg-primary group-hover:text-primary-foreground group-hover:border-primary transition-all duration-300"
+                    onClick={() => console.log(`${feature.buttonText} clicked`)}
                   >
                     {feature.buttonText}
                     <ArrowRight className="h-4 w-4 group-hover:translate-x-1 transition-transform duration-300" />
@@ -129,7 +130,7 @@ const FeaturesSection = () => {
 
         {/* Bottom CTA */}
         <div className="text-center mt-16">
-          <Button variant="kaia" size="lg">
+          <Button variant="kaia" size="lg" onClick={() => console.log('Explore All Features clicked')}>
             Explore All Features
             <TrendingUp className="h-5 w-5" />
           </Button>

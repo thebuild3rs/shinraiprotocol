@@ -30,7 +30,7 @@ const HeroSection = () => {
           {/* Badge */}
           <div className="inline-flex items-center space-x-2 bg-primary/10 border border-primary/20 rounded-full px-4 py-2 mb-8 backdrop-blur-sm">
             <div className="w-2 h-2 rounded-full gradient-kaia animate-pulse" />
-            <span className="text-sm text-primary font-medium">Built on Kaia Blockchain</span>
+            <span className="text-sm text-primary font-medium">Shinrai Protocol on Kaia</span>
           </div>
 
           {/* Main Heading */}
@@ -49,11 +49,11 @@ const HeroSection = () => {
 
           {/* CTA Buttons */}
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-12">
-            <Button variant="hero" size="lg" className="w-full sm:w-auto">
+            <Button variant="hero" size="lg" className="w-full sm:w-auto" onClick={() => console.log('Start Earning clicked')}>
               Start Earning
               <ArrowRight className="h-5 w-5" />
             </Button>
-            <Button variant="outline" size="lg" className="w-full sm:w-auto">
+            <Button variant="outline" size="lg" className="w-full sm:w-auto" onClick={() => console.log('Explore Protocol clicked')}>
               Explore Protocol
             </Button>
           </div>

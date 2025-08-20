@@ -7,7 +7,7 @@ const StatsSection = () => {
       label: "Total Value Locked",
       value: "$2.4B",
       change: "+12.5%",
-      description: "Secured in Kaia DeFi protocols"
+      description: "Secured in Shinrai Protocol"
     },
     {
       icon: Users,
@@ -40,7 +40,7 @@ const StatsSection = () => {
             Protocol Statistics
           </h2>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-            Real-time metrics showcasing the growth and adoption of Kaia DeFi ecosystem
+            Real-time metrics showcasing the growth and adoption of Shinrai Protocol
           </p>
         </div>
 
