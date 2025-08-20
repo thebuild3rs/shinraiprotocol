@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none">
+  <!-- Black background -->
+  <rect width="32" height="32" fill="#000000"/>
+  
+  <!-- Samurai Helmet in bright green -->
+  <g fill="#00FF66">
+    <!-- Main helmet body -->
+    <path d="M8 8C8 6.89543 8.89543 6 10 6H22C23.1046 6 24 6.89543 24 8V20C24 21.1046 23.1046 22 22 22H10C8.89543 22 8 21.1046 8 20V8Z"/>
+    
+    <!-- Helmet crest/horns -->
+    <path d="M12 4L14 6L18 6L20 4L18 8L14 8L12 4Z"/>
+    
+    <!-- Face mask area -->
+    <path d="M10 18C10 16.8954 10.8954 16 12 16H20C21.1046 16 22 16.8954 22 18V20C22 21.1046 21.1046 22 20 22H12C10.8954 22 10 21.1046 10 20V18Z"/>
+    
+    <!-- Eye slit -->
+    <rect x="12" y="18" width="2" height="2" fill="#000000"/>
+    <rect x="18" y="18" width="2" height="2" fill="#000000"/>
+    
+    <!-- Stylized S shape -->
+    <path d="M14 20C14 19.4477 14.4477 19 15 19H17C17.5523 19 18 19.4477 18 20C18 20.5523 17.5523 21 17 21H15C14.4477 21 14 20.5523 14 20Z"/>
+    <path d="M15 21C14.4477 21 14 21.4477 14 22C14 22.5523 14.4477 23 15 23H17C17.5523 23 18 22.5523 18 22C18 21.4477 17.5523 21 17 21H15Z"/>
+    
+    <!-- Ear guards -->
+    <rect x="6" y="12" width="2" height="6" rx="1"/>
+    <rect x="24" y="12" width="2" height="6" rx="1"/>
+  </g>
+</svg>
